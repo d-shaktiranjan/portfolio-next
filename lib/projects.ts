@@ -6,6 +6,20 @@ export const projects = {
   description: "A selection of things I’ve built.",
   items: [
     {
+      slug: "spot-tab",
+      name: "Spot Tab",
+      description:
+        "A keyboard-first browser extension for finding and managing tabs, tab groups, and launching sites.",
+      technologies: ["JavaScript", "HTML", "CSS", "WebExtensions"],
+      links: [
+        { label: "GitHub", url: "https://github.com/d-shaktiranjan/spot-tab" },
+        {
+          label: "Chrome Web Store",
+          url: "https://chromewebstore.google.com/detail/spot-tab/ehpjoainpaecnihgoaeheioblgaapjda",
+        },
+      ],
+    },
+    {
       slug: "lorin",
       name: "Lorin",
       description:
